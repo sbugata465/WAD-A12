@@ -1,0 +1,17 @@
+<html ng-app="myApp">
+<head>
+    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+</head>
+
+<body ng-controller="myCtrl">
+    <h3>{{ msg }}</h3>
+
+    <script>
+        var app = angular.module("myApp", []);
+        app.controller("myCtrl", function($scope) {
+            $scope.msg = "Abhishek Bugata, 2023000465";
+        });
+    </script>
+
+</body>
+</html>
